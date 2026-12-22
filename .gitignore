@@ -1,0 +1,42 @@
+# User configuration and machine credentials
+servers.json
+local_projects.json
+mcp_config.json
+hooks.json
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+.ssh/
+.codex/
+.gemini/
+# Runtime data, prompts, private downloads and backups
+activity.jsonl
+*.sqlite*
+exchange/
+local-workspace/
+codex-tasks/
+.ssh-gpu-mcp/
+backups/
+*.bak
+*.original
+*.tmp
+*.log
+# Development and release artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+build/
+dist/
+*.zip
+*.sha256

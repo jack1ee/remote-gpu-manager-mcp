@@ -1,0 +1,7 @@
+{
+  "gpu-lab": {
+    "root": "/srv/research",
+    "projects": ["vision-demo"],
+    "conda": ["/opt/miniconda3"]
+  }
+}
